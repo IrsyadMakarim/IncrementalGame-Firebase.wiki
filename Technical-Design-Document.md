@@ -77,11 +77,9 @@ Membuat UI dari Achievement yang sederhana, kemudian kita membuat class baru ber
 
 # Technical Design
 ## Class Diagram
-
+[https://imgur.com/a/5FE4S2O]
 
 ## Activity Diagram
+[https://imgur.com/a/5FE4S2O]
 
 ***
-
-# Administrative Data
-## Database
