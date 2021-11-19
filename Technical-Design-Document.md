@@ -53,17 +53,31 @@ Programming Language = C#
 Pada game, koin akan selalu auto collect setiap detik dengan jumlah yang sudah ditentukan. 
 
 ### Implementasi
+Membuat variable untuk menampung persentasi untuk auto collect nya, lalu membuat function bernama CollectPerSecond() yang akan menyimpan output dari semua resource dan kemudian dikalikan dengan variable yang sebelumnya. Lalu output tadi akan dimasukkan ke dalam function AddGold(). Function CollectPerSecond() kemudian akan ditaruh di dalam function Update() dimana ada variable yang menampung DeltaTime.
 
 ## Creating Incremental Tap
+Pada game player akan klik/tap layar dan kemudian koin akan bertambah setelah di tap. 
+
+### Implementasi
+Membuat function bernama CollectByTap() di dalam GameManager yang parameter nya berisi Posisi tap dan Transform. Di dalam function ini akan menyimpan output dari semua resource dan kemudian output tersebut akan dimasukkan ke dalam function AddGold(). Setelah itu membuat Class bernama TapArea yang akan memanggil function sebelumnya ketika kita tap layar koinnya.
 
 ## Unlock Resources
+Di dalam game player bisa unlock resource baru, dimana resource setelah dibeli akan menambah jumlah increment coin.
+
+### Implementasi
+Membuat class baru bernama ResourceConfigs yang bersifat Array yang berisi data - data resources. Lalu kita membuat dua function yaitu UnlockResource() dan SetUnlocked(). UnlockResource akan unlock resource jika kondisinya memenuhi, lalu SetUnlocked() akan mengubah kondisi IsUnlocked dari resource menjadi true. 
 
 ## Achievement
+Di dalam game player bisa unlock achievement berdasarkan dari aksi player (misal membeli sebuah resource).
+
+### Implementasi
+Membuat UI dari Achievement yang sederhana, kemudian kita membuat class baru bernama AchievementController yang akan ngemanage achievement. Jika kondisi memenuhi maka UI achievement akan muncul berdasarkan apa yang dilakukan.
 
 ***
 
 # Technical Design
 ## Class Diagram
+
 
 ## Activity Diagram
 
